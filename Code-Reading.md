@@ -59,3 +59,18 @@ https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js
 
 [宣言](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/third-party/two.js#L77)
 [global objectに設定](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/third-party/two.js#L87-L94)
+
+### [soundsBuffered](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L23-L34)
+[_.after](http://underscorejs.org/#after)は引数count回分呼ばれたら実行されるファンクションを作る。
+例.
+```
+> var whenCalled = function(){ console.debug('called') }
+> var call = _.after(3, whenCalled);
+
+> call()
+undefined
+> call()
+undefined
+> call()
+'called'
+```
