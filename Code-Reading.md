@@ -81,10 +81,15 @@ undefined
 ```
 
 つまりsoundsBufferedは`アルファベット数 * A-F`回呼ばれたら実行するファンクション。
-初期ロードのどのタイミングかわらないけどmp3をロードしてバッファしている模様
+初期ロードのどのタイミングかわらないけど、[この辺](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L25-L29)でmp3をロードしてバッファしている模様
 ![](https://4086b1341d2e7df1946176a564c09b3c754abcea.googledrive.com/secure/AB5fxWCD262AW36guT10rmkEM3sgLxCwUT6se_ezFMv_7QN7ioDyjNmoikFmdtmu3TPKOsKjyJL-wcaebk7iWGRtafOr12N35dqsO9lnIhY5StaQTe90n_6x93C93YYVSco2l97rDgR2XDbT1woin2uf5rO6OpNGs_aTcdY5SgCHi-Mujo8EFkU-bTAr9iDjt5ALcIr5zXjA_t58wHXvuyj3148Vl9AIaEdGHtFCTSwqcA5W90obCbuyRWejpemMpU1hO4V9omDT2KMHy_Fg_oWLdWqVnSRJjJ2WxQV_o7yVXsjPz41yoP-BmNuo-YLJhE-nOrYosc3ZxjkK07is5_qJBpFMICBJqsJxo14RxKKiJ8y8uY6DM7E30sHyj_G4Vq-ZrH9Rn_SFnDm6FZgJXMpoa7X3DffRfeGvYtRTqir0Bzk2NF2aWweQWfuCmqFLoOtgFNNbJmcUp76RzZWgP_IKpAIw4BDK-pet82FDkIysta2PuYQC3aachlpsOtSfmw2hYctJPPdNYDSGhAtpP28fuy418E9CN9zdFDzGMCfxtHOeMPL5tDQFsntqRY5e1VbJebhQIzYR/host/0B-jdnZOJbr7XUkgybU1zYUs0dG8/Screen%20Shot%202015-10-03%20at%2012.44.12%20PM.png)
 
-### Sound
+### Sound class
 [sound.js](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/sound.js)で定義されているクラス
+
+HTML５の音を操作する標準機能である[AudioContext](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/sound.js#L9)をロードして使っている
+
 newすると[指定されたurlのファイルをロードして各Soundのインスタンス変数に格納する](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/sound.js#L26-L35)
 このクラスはその他[play,pause,stopなどの音の操作を担当する](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/sound.js#L76-L115)
+
+## initialize()
