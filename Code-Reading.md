@@ -55,7 +55,9 @@ https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js
 ```
 
 ### [26 * letters.length](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L21)
-26はアルファベットの合計数、lettersはA-Fの文字が定義されてるけど用途はこれを読んでる時点ではよく分からない
+26はアルファベットの合計数、lettersはA-Fの文字が定義されていて、`Neuronal-Synchrony/assets/`の下のディレクトリに対応してそう。A-Fそれぞれに２６個の同名のmp3ファイルがある。おそらく一個のmp3がキーボードに対応していて、モードがA-F通りあり切り替わると音が変るという風になっていそう（予想）。
+
+![](https://4086b1341d2e7df1946176a564c09b3c754abcea.googledrive.com/secure/AB5fxWDEuqegK3yzCg4CPTUDhnLPqEe7BPr98HtBtbvLj5IsHRZ2jvoaRLOgj_D4Do-d8_4AJ4oFqdtW5K5sPLdPDV3C0rs93Msz1BF3ox_pW-0UilGSz-YM99PuqTa6-yC3-Q_ziP95CQnZGATj6kxyGNoStvr2Uw2R2L23gb5s0hIKhhEtSr5Ds2WfPSgPoI8U28gfIgdYxqg-hWwcjcQvmL6mF0l6XDF_qoqgMvHzIZfnfF77963AUvtMK0JQ6c6yX1k8HsfYWwm1-9lxF1lQg0-Rp9awHY8tE-2zicsGWZvEVnUZarZJCvw5HPnNhy8vO0ahqXQya8BM9TCPD0cQy-Pc3dQ6mfbsJJ8y-Tbp9ezTPk5aDnel0pMT31ptq759NDDOlCEdxqMZE3CkGzmFXe-RezCzTuZ8gB0i5oFfmeY_OJGQt3mig3JP9rRD7RVjS9hAeiOKFK8emaTwM1HIcviTuMZtoUossmUf87YTEUJS5px3YshuGu6xdoWSwunWQv08D4XodFXYHMmi6qrihvqqZjPQ0OY00omMZ50YSIKDf97Fuwdabe_RhDR3U1-4rQlV6Sno/host/0B-jdnZOJbr7XUkgybU1zYUs0dG8/Screen%20Shot%202015-10-03%20at%2012.28.08%20PM.png)
 
 
 ### `_`はunderscore.jsのインスタンス
@@ -82,6 +84,3 @@ undefined
 
 つまりsoundsBufferedは`アルファベット数 * A-F`回呼ばれたら実行するファンクション。
 
-
-
-![](https://4086b1341d2e7df1946176a564c09b3c754abcea.googledrive.com/secure/AB5fxWDEuqegK3yzCg4CPTUDhnLPqEe7BPr98HtBtbvLj5IsHRZ2jvoaRLOgj_D4Do-d8_4AJ4oFqdtW5K5sPLdPDV3C0rs93Msz1BF3ox_pW-0UilGSz-YM99PuqTa6-yC3-Q_ziP95CQnZGATj6kxyGNoStvr2Uw2R2L23gb5s0hIKhhEtSr5Ds2WfPSgPoI8U28gfIgdYxqg-hWwcjcQvmL6mF0l6XDF_qoqgMvHzIZfnfF77963AUvtMK0JQ6c6yX1k8HsfYWwm1-9lxF1lQg0-Rp9awHY8tE-2zicsGWZvEVnUZarZJCvw5HPnNhy8vO0ahqXQya8BM9TCPD0cQy-Pc3dQ6mfbsJJ8y-Tbp9ezTPk5aDnel0pMT31ptq759NDDOlCEdxqMZE3CkGzmFXe-RezCzTuZ8gB0i5oFfmeY_OJGQt3mig3JP9rRD7RVjS9hAeiOKFK8emaTwM1HIcviTuMZtoUossmUf87YTEUJS5px3YshuGu6xdoWSwunWQv08D4XodFXYHMmi6qrihvqqZjPQ0OY00omMZ50YSIKDf97Fuwdabe_RhDR3U1-4rQlV6Sno/host/0B-jdnZOJbr7XUkgybU1zYUs0dG8/Screen%20Shot%202015-10-03%20at%2012.28.08%20PM.png)
