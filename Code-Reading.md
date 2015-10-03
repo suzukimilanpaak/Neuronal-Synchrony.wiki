@@ -54,7 +54,7 @@ https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js
 > => Object {http://localhost:3000/: undefined, hash: undefined}
 ```
 
-### `_`はtwo.jsのインスタンス
+### `_`はunderscore.jsのインスタンス
 [★](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L23)
 
 [宣言](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/third-party/two.js#L77)
