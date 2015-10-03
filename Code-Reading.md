@@ -54,6 +54,10 @@ https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js
 > => Object {http://localhost:3000/: undefined, hash: undefined}
 ```
 
+### [26 * letters.length](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L21)
+26はアルファベットの合計数、lettersはA-Fの文字が定義されてるけど用途はこれを読んでる時点ではよく分からない
+
+
 ### `_`はunderscore.jsのインスタンス
 [★](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L23)
 
@@ -62,6 +66,7 @@ https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js
 
 ### [soundsBuffered](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/main.js#L23-L34)
 [_.after](http://underscorejs.org/#after)は引数count回分呼ばれたら実行されるファンクションを作る。
+
 例.
 ```
 > var whenCalled = function(){ console.debug('called') }
@@ -74,3 +79,4 @@ undefined
 > call()
 'called'
 ```
+
