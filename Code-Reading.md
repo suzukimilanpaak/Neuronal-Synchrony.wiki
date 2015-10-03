@@ -82,3 +82,7 @@ undefined
 
 つまりsoundsBufferedは`アルファベット数 * A-F`回呼ばれたら実行するファンクション。
 
+
+
+![](https%3A//drive.google.com/78d87120-7e93-41a3-ba43-e9500cdd7181)
+
