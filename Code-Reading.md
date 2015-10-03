@@ -80,3 +80,5 @@ undefined
 'called'
 ```
 
+つまりsoundsBufferedは`アルファベット数 * A-F`回呼ばれたら実行するファンクション。
+
