@@ -94,6 +94,17 @@ newすると[指定されたurlのファイルをロードして各Soundのイ�
 
 ## initialize()
 
+
 ## animation.js(星)
 - [この辺](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/animations.js#L1679-L1799)がL keyを押した時に再生されるzigzag animationの定義。ただ、押したkeyと再生されるanimationの対応付けは（おそらく）なされていない。
 - 他にも[clay](https://github.com/suzukimilanpaak/Neuronal-Synchrony/blob/master/src/animations.js#L402-L545), dotted_spiral, suspension, confetti, timer, ufo, splites, moon, strikeなどの関数が各animationを描画するための動きのコードになっている
+
+### キーとアニメーションの関係
+- キーを受け取っている場所[★](https://github.com/jonobr1/Neuronal-Synchrony/blob/7826292780e028b5334b9cd747ef84ee614c8765/src/main.js#L140)
+
+- キーを元にトリガーしてる場所[★](https://github.com/jonobr1/Neuronal-Synchrony/blob/7826292780e028b5334b9cd747ef84ee614c8765/src/main.js#L246)
+
+indexの値は`num,num`の二次元配列
+Q-P: 0
+A-L: 1
+Z-M: 2
